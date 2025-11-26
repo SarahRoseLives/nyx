@@ -1,0 +1,10 @@
+welcome_message: |
+  Welcome to Nyx.
+
+# Set to true to keep the same .onion address.
+# Set to false to get a new one every time you restart.
+persistent_identity: true
+
+users:
+  - username: admin
+    password_hash: "$2a$10$.........."
